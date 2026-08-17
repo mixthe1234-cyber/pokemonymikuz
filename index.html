@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="GO HUB — nowoczesny fanowski portal Pokémon GO">
+<title>GO HUB — Pokémon GO</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="ambient a1"></div><div class="ambient a2"></div>
+
+<header class="navbar">
+  <a href="#" class="logo"><span>⚡</span> GO<span>HUB</span></a>
+  <button class="mobile-menu" id="mobileMenu">☰</button>
+  <nav id="nav">
+    <a href="#pokedex">Pokédex</a>
+    <a href="#raids">Raids</a>
+    <a href="#pvp">PvP</a>
+    <a href="#events">Eventy</a>
+    <a href="#guides">Poradniki</a>
+  </nav>
+  <div class="nav-right">
+    <button id="theme" class="square">☾</button>
+    <a class="repo" href="https://github.com/new" target="_blank">GitHub ↗</a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero-content">
+    <span class="eyebrow">THE ULTIMATE FAN HUB</span>
+    <h1>Pokémon GO.<br><strong>Wszystko dla trenera.</strong></h1>
+    <p>Odkrywaj Pokémony, sprawdzaj typy i statystyki, planuj PvP, przygotowuj Raidy i ucz się nowych trików.</p>
+    <div class="hero-buttons">
+      <a class="btn primary" href="#pokedex">Otwórz Pokédex</a>
+      <a class="btn secondary" href="#raids">Raid Center →</a>
+    </div>
+    <div class="hero-points"><span>✓ 1000+ Pokémonów</span><span>✓ Mobile first</span><span>✓ GitHub Pages</span></div>
+  </div>
+  <div class="hero-visual">
+    <div class="orbit orbit1"></div><div class="orbit orbit2"></div>
+    <div class="ball"><i></i></div>
+    <span class="orb-p p1">⚡</span><span class="orb-p p2">🔥</span><span class="orb-p p3">💧</span>
+  </div>
+</section>
+
+<section class="numbers">
+ <div><b>1025+</b><small>Pokémonów</small></div>
+ <div><b>18</b><small>Typów</small></div>
+ <div><b>3</b><small>Ligi PvP</small></div>
+ <div><b>∞</b><small>Możliwości</small></div>
+</section>
+
+<section id="pokedex" class="section">
+ <div class="section-title">
+   <div><span class="eyebrow">DISCOVER</span><h2>Pokédex</h2><p>Szukaj po nazwie, numerze albo typie.</p></div>
+   <div class="search"><span>⌕</span><input id="search" placeholder="np. Pikachu, 25..." autocomplete="off"></div>
+ </div>
+ <div class="filters" id="filters">
+   <button class="active" data-type="all">Wszystkie</button>
+   <button data-type="normal">Normal</button><button data-type="fire">🔥 Fire</button><button data-type="water">💧 Water</button>
+   <button data-type="electric">⚡ Electric</button><button data-type="grass">🌿 Grass</button><button data-type="psychic">🔮 Psychic</button>
+   <button data-type="dragon">🐉 Dragon</button><button data-type="dark">🌑 Dark</button>
+ </div>
+ <div id="dexStatus" class="muted">Ładowanie danych…</div>
+ <div id="pokemonGrid" class="pokemon-grid"></div>
+ <button id="more" class="more">Pokaż więcej</button>
+</section>
+
+<section id="raids" class="section wide dark">
+ <div class="section-title"><div><span class="eyebrow">BATTLE CENTER</span><h2>Raids</h2><p>Przygotuj kontrę i ruszaj do walki.</p></div><span class="live">● LIVE</span></div>
+ <div class="raid-grid">
+  <article class="raid legendary"><span>LEGENDARY • 5★</span><div>🐉</div><h3>Legendary Raid</h3><p>Najmocniejsze bossy wymagają dobrego teamu i kilku trenerów.</p><footer>⚔️ 5★ <b>•</b> 👥 Team</footer></article>
+  <article class="raid mega"><span>MEGA RAID</span><div>🔥</div><h3>Mega Raid</h3><p>Zdobywaj Mega Energy i wzmacniaj swoje Pokémony.</p><footer>⚔️ Mega <b>•</b> 👥 Team</footer></article>
+  <article class="raid shadow"><span>SHADOW RAID</span><div>👁️</div><h3>Shadow Raid</h3><p>Przygotuj Purified Gems i odpowiednie kontry.</p><footer>⚔️ Shadow <b>•</b> 👥 Team</footer></article>
+ </div>
+</section>
+
+<section id="pvp" class="section">
+ <div class="section-title"><div><span class="eyebrow">GO BATTLE LEAGUE</span><h2>PvP Arena</h2><p>Trzy ligi. Tysiące możliwych drużyn.</p></div></div>
+ <div class="pvp-grid">
+  <article><span>🥉</span><h3>Great League</h3><p>Limit: <b>1500 CP</b></p><button onclick="notice('Great League — limit 1500 CP')">Sprawdź meta →</button></article>
+  <article><span>🥈</span><h3>Ultra League</h3><p>Limit: <b>2500 CP</b></p><button onclick="notice('Ultra League — limit 2500 CP')">Sprawdź meta →</button></article>
+  <article><span>🥇</span><h3>Master League</h3><p><b>Bez limitu CP</b></p><button onclick="notice('Master League — bez limitu CP')">Sprawdź meta →</button></article>
+ </div>
+</section>
+
+<section id="events" class="section wide dark">
+ <div class="section-title"><div><span class="eyebrow">STAY UPDATED</span><h2>Eventy</h2><p>Przykładowy układ kalendarza — podmień dane na aktualne.</p></div></div>
+ <div class="events">
+  <article><div class="date"><b>17</b><small>SIE</small></div><div><label>COMMUNITY</label><h3>Community Day</h3><p>Bonusy, ekskluzywny atak i zwiększone spawny.</p></div><span>→</span></article>
+  <article><div class="date"><b>22</b><small>SIE</small></div><div><label>EVENT</label><h3>Adventure Week</h3><p>Eksploracja, jajka i nagrody za chodzenie.</p></div><span>→</span></article>
+  <article><div class="date"><b>30</b><small>SIE</small></div><div><label>RAID</label><h3>Raid Weekend</h3><p>Specjalne bossy i więcej okazji do walki.</p></div><span>→</span></article>
+ </div>
+</section>
+
+<section id="guides" class="section">
+ <div class="section-title"><div><span class="eyebrow">LEARN</span><h2>Poradniki</h2></div></div>
+ <div class="guide-grid">
+  <article><span>🚀</span><h3>Start od zera</h3><p>Najważniejsze rzeczy dla początkującego trenera.</p></article>
+  <article><span>🎯</span><h3>Excellent Throws</h3><p>Curveball, Excellent i szybkie zdobywanie XP.</p></article>
+  <article><span>🧬</span><h3>Ewolucje</h3><p>Cukierki, przedmioty i planowanie ewolucji.</p></article>
+  <article><span>💪</span><h3>Budowanie teamu</h3><p>Typy, kontry i podstawy strategii.</p></article>
+ </div>
+</section>
+</main>
+
+<footer><a class="logo" href="#"><span>⚡</span> GO<span>HUB</span></a><p>Fanowski projekt. Nie jest powiązany z Niantic ani The Pokémon Company.</p><small>© 2026 GO HUB</small></footer>
+<div id="toast"></div>
+<script src="script.js"></script>
+</body>
+</html>
